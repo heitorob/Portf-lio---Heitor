@@ -1,0 +1,139 @@
+/*
+SITE PORTFÓLIO - Paleta de Cores
+#181F37 - Azul Marinho Cinzento (Azul Oxford)
+#2A3D73 - Azul Marinho Médio
+#10288C - Azul Médio
+#1FA600 - Verde Médio
+#CDFF9C - Verde Amarelado Neon
+*/
+
+body {
+    margin: 0;
+    background-color: #181F37;
+    color: #E6EAF5;
+}
+
+.menu-superior {
+    position: absolute;
+    z-index: 2;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 8vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #2A3D73;
+}
+
+.titulo-site {
+    flex: 4;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+
+    white-space: nowrap;
+    font-size: clamp(1rem, 2vw, 2rem);
+}
+
+.textos-link {
+    text-decoration: none;
+    color:#CDFF9C;
+}
+
+.textos-link:hover {
+    color: #EDFFBC;
+    text-shadow: 0 0 1px #EDFFBC;
+}
+
+.botoes-paginas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #2A3D73;
+    border: 2px outset #10288C;
+    color: #CDFF9C;
+
+    text-decoration: none;
+    text-align: center;
+    font-size: clamp(0.4rem, 1vw, 1.3rem);
+
+    box-sizing: border-box;
+    flex: 1;
+    padding: 8px;
+    margin: 0 4px;
+}
+
+.pagina-atual {  
+    border: 2px inset #10288C;
+}
+
+.botoes-paginas:hover {
+    color: #1FA600;
+    border: 2px outset #EDFFBC;
+    background-color: #CDFF9C;
+}
+
+.botoes-paginas:active {
+    color: #1FA600;
+    border: 2px inset #EDFFBC;
+    background-color: #CDFF9C;
+}
+
+.conteudo {
+    margin-top: 8vh;
+}
+
+main {
+    margin: 0 clamp(1rem, 2vw, 3rem);
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 3rem;
+    min-height: 70vh;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: justify;
+}
+
+.bloco-conteudo {
+    grid-column: span 12;
+}
+
+.bloco-conteudo h1 {
+    color: #CDFF9C;
+    font-size: clamp(1.8rem, 3.5vw, 3.5rem);
+}
+
+.bloco-conteudo h2 {
+    color: #CDFF9C;
+    font-size: clamp(1.2rem, 2.6vw, 2.6rem);
+}
+
+.rodape {
+    grid-column: span 12;
+    background-color: #24305A;
+    
+    padding: 10px;
+    text-align: center;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.rodape h1 {
+    font-size: clamp(1.1rem, 1.6vw, 1.6rem);
+    grid-column: span 3;
+}
+
+.rodape a {
+    font-size: clamp(0.8rem, 1.2vw, 1.2rem);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
